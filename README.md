@@ -4,8 +4,8 @@
 Extract and manipulate data from multiple tables using fundamental SQL queries.
 
 # Tools
-- DB Browser for SQLite  
-- MySQL Workbench  
+- DB Browser for SQL*plus
+- VisualStudio Code
 
 # Deliverables
 - `task-3.sql` containing queries with `SELECT`, `WHERE`, `ORDER BY`, `LIMIT`, and other filtering techniques.
@@ -48,3 +48,4 @@ After running this task, you will have a clear understanding of:
 - Applying conditional filters  
 - Sorting and limiting query results  
 - Using aliases and extracting distinct values
+
